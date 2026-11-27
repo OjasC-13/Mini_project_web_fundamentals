@@ -23,7 +23,6 @@ function loadPassage() {
     }
 }
 
-// Start the 60-second timer
 function startTimer() {
     timer = setInterval(function() {
         if (timeLeft > 0) {
