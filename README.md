@@ -1,1 +1,1 @@
-# Mini_project_web_fundamentals
+# Typing Speed Test
